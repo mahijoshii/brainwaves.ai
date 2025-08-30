@@ -1,0 +1,22 @@
+﻿# Large / generated
+data/
+models/
+reports/
+
+# Virtual envs
+.venv/
+venv/
+
+# Python cache & build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.egg-info/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
